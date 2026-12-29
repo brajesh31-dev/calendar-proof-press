@@ -1,0 +1,13 @@
+name: Native date interface
+description: Report an interaction or display discrepancy
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Fixed synthetic steps and expected result
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Viewport width, browser, input method and motion
