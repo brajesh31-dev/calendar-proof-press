@@ -1,0 +1,15 @@
+name: Date model discrepancy
+description: Report a synthetic Gregorian or step validation discrepancy
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Fixed policy and date, expected flags
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual independent and native receipts
+    validations:
+      required: true
