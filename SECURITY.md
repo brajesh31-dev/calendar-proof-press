@@ -1,0 +1,3 @@
+# Security and privacy
+
+Report vulnerabilities privately where repository reporting is available; avoid disclosing personal dates, credentials or active exploit details publicly. This example uses fixed synthetic date policies and local native date values without storage, accounts, analytics or external services. FormData is read solely for the on-page receipt; submission is prevented and blocked by content security policy. Origin-restricted scripts, styles and images and pinned workflow actions preserve a limited runtime surface. Keep native and independent input validation and local-only behavior.
