@@ -1,0 +1,3 @@
+# Art direction
+
+A fictional print proof desk with warm stock, dark umber, a rust date stamp and soft green eligible markers. The original cover depicts the fixed Leap seam pair, not a photographed calendar or real appointment. Oversized serif headings and compact mono labels establish restrained editorial hierarchy. Calendar grids show precise geometry and explicit day labels. The bench's draft status stays adjacent to independently computed applied receipts; users can compare invalid native and model state without mutating the proof. Two months remain paired on large screens and stack on narrow screens. Reduced-motion removes button transitions.
